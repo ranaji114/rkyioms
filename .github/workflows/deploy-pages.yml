@@ -53,7 +53,7 @@ jobs:
         run: |
           # Next.js basePath does not automatically prefix next/image src values.
           # Prefix only unprefixed /images/ paths in exported assets.
-          find out -type f \\( -name '*.html' -o -name '*.js' -o -name '*.css' -o -name '*.json' \\) -print0 | \\
+          find out -type f \( -name '*.html' -o -name '*.js' -o -name '*.css' -o -name '*.json' \) -print0 | \
             xargs -0 -r perl -pi -e 's{(?<!/rkyioms)/images/}{/rkyioms/images/}g'
 
       - name: Upload Pages artifact
